@@ -1,0 +1,19 @@
+{
+  "name": "opstree-nodejs-app",
+  "version": "1.0.0",
+  "description": "Opstree Node.js CI/CD Accelerator Application",
+  "main": "src/index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "build": "node --check src/index.js src/app.js src/calculator.js",
+    "test": "vitest run --coverage --coverage.reporter=text --coverage.reporter=lcov --coverage.reporter=html --reporter=default --reporter=junit --outputFile=junit.xml"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.9",
+    "vitest": "^4.1.9"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
